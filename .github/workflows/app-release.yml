@@ -76,7 +76,7 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2
         with:
           # `stable` acompanha o canal; o pubspec exige Dart ^3.12.2 e o stable
           # atual está acima disso. Se um dia o stable saltar e quebrar algo
@@ -143,7 +143,7 @@ jobs:
       # separado do de cima justamente por isso — roda em paralelo e não paga o
       # preço do Android. `analyze` e `test` também não se repetem aqui: o job
       # `release` já os roda no mesmo commit.
-      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2
         with:
           channel: stable
           cache: true
